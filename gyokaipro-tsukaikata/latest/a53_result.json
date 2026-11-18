@@ -1,0 +1,13 @@
+{
+  "gate": "A-53 Download Asset Gate",
+  "status": "PASS",
+  "layer": "Layer1",
+  "site_key": "gyokaipro-tsukaikata",
+  "service_name": "業界プロ.com",
+  "domain": "recruitment_saas",
+  "checklist_path": "/Users/ishidamotoki/Applications/CroudeCode作業フォルダ/affiliate-tool/public/evidence/gyokaipro-tsukaikata/latest/checklist.html",
+  "item_count": 12,
+  "file_size_bytes": 7729,
+  "generated_at": "2026-11-18T12:57:48.119916",
+  "blockers": []
+}
