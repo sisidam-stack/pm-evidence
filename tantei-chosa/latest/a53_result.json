@@ -6,8 +6,8 @@
   "service_name": "探偵社SIGNAL",
   "domain": "detective_agency",
   "checklist_path": "/Users/ishidamotoki/Applications/CroudeCode作業フォルダ/affiliate-tool/public/evidence/tantei-chosa/latest/checklist.html",
-  "item_count": 14,
-  "file_size_bytes": 8454,
-  "generated_at": "2026-11-13T06:07:38.070437",
+  "item_count": 15,
+  "file_size_bytes": 8893,
+  "generated_at": "2026-11-21T23:40:39.587967",
   "blockers": []
 }
