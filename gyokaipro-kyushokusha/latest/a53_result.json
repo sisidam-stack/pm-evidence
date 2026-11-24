@@ -1,0 +1,13 @@
+{
+  "gate": "A-53 Download Asset Gate",
+  "status": "PASS",
+  "layer": "Layer1",
+  "site_key": "gyokaipro-kyushokusha",
+  "service_name": "業界プロ.com",
+  "domain": "recruitment_saas",
+  "checklist_path": "/Users/ishidamotoki/Applications/CroudeCode作業フォルダ/affiliate-tool/public/evidence/gyokaipro-kyushokusha/latest/checklist.html",
+  "item_count": 12,
+  "file_size_bytes": 7748,
+  "generated_at": "2026-11-24T19:41:29.264520",
+  "blockers": []
+}
