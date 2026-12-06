@@ -1,0 +1,13 @@
+{
+  "gate": "A-53 Download Asset Gate",
+  "status": "PASS",
+  "layer": "Layer1",
+  "site_key": "chickengolf-ikurakakaru",
+  "service_name": "チキンゴルフ",
+  "domain": "golf_school",
+  "checklist_path": "/Users/ishidamotoki/Applications/CroudeCode作業フォルダ/affiliate-tool/public/evidence/chickengolf-ikurakakaru/latest/checklist.html",
+  "item_count": 14,
+  "file_size_bytes": 8924,
+  "generated_at": "2026-12-07T05:25:49.322572",
+  "blockers": []
+}
