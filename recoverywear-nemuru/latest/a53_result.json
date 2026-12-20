@@ -1,0 +1,13 @@
+{
+  "gate": "A-53 Download Asset Gate",
+  "status": "PASS",
+  "layer": "Layer1",
+  "site_key": "recoverywear-nemuru",
+  "service_name": "ねむる惑星（睡眠技研）",
+  "domain": "recovery_wear",
+  "checklist_path": "/Users/ishidamotoki/Applications/CroudeCode作業フォルダ/affiliate-tool/public/evidence/recoverywear-nemuru/latest/checklist.html",
+  "item_count": 13,
+  "file_size_bytes": 8446,
+  "generated_at": "2026-12-21T08:32:05.767898",
+  "blockers": []
+}
