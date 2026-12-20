@@ -3,132 +3,234 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TOJIリカバリーウェア 購入前チェックリスト</title>
+<title>マイまくら リカバリーウェア 購入前チェックシート</title>
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: 'Noto Sans JP', 'Hiragino Sans', 'Meiryo', sans-serif; font-size: 14px; line-height: 1.7; color: #1f2937; background: #f9fafb; padding: 20px; max-width: 720px; margin: 0 auto; }
-.header { background: linear-gradient(135deg, #ea580c, #fb923c); color: #fff; padding: 20px 24px; border-radius: 10px; margin-bottom: 20px; }
+body {
+  font-family: 'Noto Sans JP', 'Hiragino Sans', 'Meiryo', sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #1f2937;
+  background: #f9fafb;
+  padding: 20px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.header {
+  background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+  color: #fff;
+  padding: 20px 24px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
 .header h1 { font-size: 1.25rem; font-weight: bold; margin-bottom: 4px; }
 .header .meta { font-size: .8rem; opacity: .85; }
-.section-title { font-size: .8rem; font-weight: bold; color: #6b7280; text-transform: uppercase; letter-spacing: .05em; margin: 20px 0 8px; padding-bottom: 4px; border-bottom: 1px solid #e5e7eb; }
-.check-item { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; background: #fff; border: 1px solid #e5e7eb; border-radius: 6px; margin-bottom: 6px; cursor: pointer; transition: background .15s; }
+.section-title {
+  font-size: .8rem;
+  font-weight: bold;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  margin: 20px 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #e5e7eb;
+}
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  transition: background .15s;
+}
+.scope-note {
+  background: #fffbeb;
+  border: 1px solid #f59e0b;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  font-size: .85rem;
+}
 .check-item:hover { background: #f0f9ff; }
 .check-box { width: 18px; height: 18px; cursor: pointer; flex-shrink: 0; margin-top: 2px; accent-color: #3b82f6; }
 label { display: flex; flex-wrap: wrap; gap: 4px 8px; cursor: pointer; flex: 1; }
-.check-num { background: #dbeafe; color: #1d4ed8; font-size: .75rem; font-weight: bold; border-radius: 3px; padding: 0 5px; white-space: nowrap; }
-.check-cat { font-size: .8rem; color: #6b7280; white-space: nowrap; }
+.check-num {
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-size: .75rem;
+  font-weight: bold;
+  border-radius: 3px;
+  padding: 0 5px;
+  white-space: nowrap;
+}
+.check-cat {
+  font-size: .8rem;
+  color: #6b7280;
+  white-space: nowrap;
+}
 .check-text { font-size: .88rem; color: #1f2937; }
 input:checked + label .check-text { text-decoration: line-through; color: #9ca3af; }
-.footer { text-align: center; font-size: .75rem; color: #9ca3af; margin-top: 20px; padding-top: 12px; border-top: 1px solid #e5e7eb; }
-.print-btn { display: block; width: 100%; padding: 10px; background: #3b82f6; color: #fff; border: none; border-radius: 6px; font-size: .9rem; cursor: pointer; margin-top: 16px; }
+.footer {
+  text-align: center;
+  font-size: .75rem;
+  color: #9ca3af;
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+}
+.print-btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: .9rem;
+  cursor: pointer;
+  margin-top: 16px;
+}
 .print-btn:hover { background: #2563eb; }
-@media print { body { background: #fff; padding: 0; max-width: 100%; } .header { background: #1d4ed8 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; } .check-box { -webkit-print-color-adjust: exact; } .print-btn { display: none; } .check-item { break-inside: avoid; } }
+
+@media print {
+  body { background: #fff; padding: 0; max-width: 100%; }
+  .header { background: #1d4ed8 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .check-box { -webkit-print-color-adjust: exact; }
+  .print-btn { display: none; }
+  .check-item { break-inside: avoid; }
+}
 </style>
 </head>
 <body>
 <div class="header">
-  <h1>📋 TOJIリカバリーウェア 購入前チェックリスト</h1>
-  <div class="meta">購入前チェックリスト｜2026年07月08日 作成</div>
+  <h1>📋 マイまくら リカバリーウェア</h1>
+  <div class="meta">購入前チェックシート｜2026年12月21日 作成</div>
 </div>
-<div class="section-title">確認事項（全12項目）</div>
+
+<div class="section-title">確認事項（全14項目）</div>
 
         <div class="check-item">
           <input type="checkbox" id="chk1" class="check-box">
           <label for="chk1">
             <span class="check-num">01</span>
-            <span class="check-cat">商品構成の理解</span>
-            <span class="check-text">販売されているのはTシャツ等の単品で、上下セット商品ではないことを理解した</span>
+            <span class="check-cat">選ぶ前に考えること</span>
+            <span class="check-text">主に着る季節（冬・春秋・夏）を決めた</span>
           </label>
         </div>
         <div class="check-item">
           <input type="checkbox" id="chk2" class="check-box">
           <label for="chk2">
             <span class="check-num">02</span>
-            <span class="check-cat">モデルの選択</span>
-            <span class="check-text">希望のモデル（TOJI / TOJIT / TOJI2）を決めた</span>
+            <span class="check-cat">選ぶ前に考えること</span>
+            <span class="check-text">寝るときの部屋の寒さと、ふだんの寝具を思い浮かべた</span>
           </label>
         </div>
         <div class="check-item">
           <input type="checkbox" id="chk3" class="check-box">
           <label for="chk3">
             <span class="check-num">03</span>
-            <span class="check-cat">サイズの確認</span>
-            <span class="check-text">公式サイトのサイズ表で自分に合うサイズを確認した</span>
+            <span class="check-cat">選ぶ前に考えること</span>
+            <span class="check-text">自分用か贈り物かを決めた</span>
           </label>
         </div>
         <div class="check-item">
           <input type="checkbox" id="chk4" class="check-box">
           <label for="chk4">
             <span class="check-num">04</span>
-            <span class="check-cat">在庫の確認</span>
-            <span class="check-text">希望モデル・サイズがSOLD OUTでないか公式サイトで確認した</span>
+            <span class="check-cat">シリーズを選ぶ</span>
+            <span class="check-text">向く季節を確かめた（スウェット・フリースは10月〜5月、オールシーズン2種は9月〜6月、ドライ半袖は4月〜10月、ドライ長袖は3月〜11月）</span>
           </label>
         </div>
         <div class="check-item">
           <input type="checkbox" id="chk5" class="check-box">
           <label for="chk5">
             <span class="check-num">05</span>
-            <span class="check-cat">価格・送料の確認</span>
-            <span class="check-text">税込価格と送料の条件を公式購入ページで確認した</span>
+            <span class="check-cat">シリーズを選ぶ</span>
+            <span class="check-text">マグマパワーとスタンダードモデルのどちらにするかを決めた（6種類とも一般医療機器）</span>
           </label>
         </div>
         <div class="check-item">
           <input type="checkbox" id="chk6" class="check-box">
           <label for="chk6">
             <span class="check-num">06</span>
-            <span class="check-cat">支払い方法の確認</span>
-            <span class="check-text">利用できる支払い方法を公式購入ページで確認した</span>
+            <span class="check-cat">サイズと色</span>
+            <span class="check-text">スタンダードモデルのサイズ（S/M/L/LL）と色（ネイビー/グレー/ブラック）を選んだ</span>
           </label>
         </div>
         <div class="check-item">
           <input type="checkbox" id="chk7" class="check-box">
           <label for="chk7">
             <span class="check-num">07</span>
-            <span class="check-cat">医療機器でない理解</span>
-            <span class="check-text">公式FAQ「本製品は医療機器ではありません」を読み、治療目的の製品でないことを理解した</span>
+            <span class="check-cat">サイズと色</span>
+            <span class="check-text">ユニセックスのサイズ表で、身長と着丈・袖丈を確かめた</span>
           </label>
         </div>
         <div class="check-item">
           <input type="checkbox" id="chk8" class="check-box">
           <label for="chk8">
             <span class="check-num">08</span>
-            <span class="check-cat">効果の個人差</span>
-            <span class="check-text">温感・リラックス感の体感には個人差があることを理解した</span>
+            <span class="check-cat">価格と送料</span>
+            <span class="check-text">公式サイトで今の価格とセールの期間を確かめた</span>
           </label>
         </div>
         <div class="check-item">
           <input type="checkbox" id="chk9" class="check-box">
           <label for="chk9">
             <span class="check-num">09</span>
-            <span class="check-cat">お手入れ方法の確認</span>
-            <span class="check-text">洗濯方法・洗濯耐性についての説明を確認した</span>
+            <span class="check-cat">価格と送料</span>
+            <span class="check-text">送料が無料になる金額をご利用ガイドで確かめた（送料は全国一律・一定額以上で無料（離島等は中継料金））</span>
           </label>
         </div>
         <div class="check-item">
           <input type="checkbox" id="chk10" class="check-box">
           <label for="chk10">
             <span class="check-num">10</span>
-            <span class="check-cat">返品・交換条件</span>
-            <span class="check-text">公式サイトの返品・交換ポリシーを確認した</span>
+            <span class="check-cat">注文の前に</span>
+            <span class="check-text">お客様都合の返品は原則できないことを知った（不良・誤送は店の負担で返品・交換）</span>
           </label>
         </div>
         <div class="check-item">
           <input type="checkbox" id="chk11" class="check-box">
           <label for="chk11">
             <span class="check-num">11</span>
-            <span class="check-cat">購入経路の確認</span>
-            <span class="check-text">公式サイト（toji-wear.jp）からの直接購入であることを確認した</span>
+            <span class="check-cat">注文の前に</span>
+            <span class="check-text">キャンセルは出荷前までで、購入後30分以内はマイページからできることを知った</span>
           </label>
         </div>
         <div class="check-item">
           <input type="checkbox" id="chk12" class="check-box">
           <label for="chk12">
             <span class="check-num">12</span>
-            <span class="check-cat">ギフト対応の確認</span>
-            <span class="check-text">贈り物の場合はギフト包装の可否を確認した</span>
+            <span class="check-cat">注文の前に</span>
+            <span class="check-text">支払い方法を決めた（クレジットカード・PayPay・Amazon Pay・Paidy後払い・コンビニ前払い）</span>
           </label>
         </div>
-<button class="print-btn" onclick="window.print()">🖨 このチェックリストを印刷する</button>
-<div class="footer">本チェックリストは編集部が作成した確認用資料です。最新の情報は必ず公式サイトでご確認ください。</div>
+        <div class="check-item">
+          <input type="checkbox" id="chk13" class="check-box">
+          <label for="chk13">
+            <span class="check-num">13</span>
+            <span class="check-cat">届いた後</span>
+            <span class="check-text">洗濯ネットを使い、形を整えてすぐに陰干しすることを知った</span>
+          </label>
+        </div>
+        <div class="check-item">
+          <input type="checkbox" id="chk14" class="check-box">
+          <label for="chk14">
+            <span class="check-num">14</span>
+            <span class="check-cat">届いた後</span>
+            <span class="check-text">体調に不安があるときは、かかりつけの医師に相談してから使うことにした</span>
+          </label>
+        </div>
+
+<button class="print-btn" onclick="window.print()">🖨️ 印刷 / PDFで保存</button>
+
+<div class="footer">
+  このチェックリストは マイまくら リカバリーウェア の申込み前確認用です。
+  情報は 2026年12月21日 時点のものです。最新情報は公式サイトでご確認ください。
+</div>
 </body>
 </html>
