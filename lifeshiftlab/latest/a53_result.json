@@ -6,8 +6,8 @@
   "service_name": "ライフシフトラボ",
   "domain": "career_school",
   "checklist_path": "public/evidence/lifeshiftlab/latest/checklist.html",
-  "item_count": 15,
-  "file_size_bytes": 9453,
-  "generated_at": "2026-10-16T14:47:53.217033",
+  "item_count": 34,
+  "file_size_bytes": 18388,
+  "generated_at": "2026-12-18T15:17:57.158048",
   "blockers": []
 }
